@@ -1,0 +1,1 @@
+Task 0: check whether number is postive, negative or zero
